@@ -1,0 +1,18 @@
+{
+  "name": "ladle-ar-stirring-sim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "钢包底吹氩搅拌仿真平台 (TypeScript + WebGPU)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "node serve.mjs 8080",
+    "test": "node test/smoke.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.67",
+    "puppeteer-core": "^26.0.0",
+    "typescript": "^5.9.3"
+  }
+}
